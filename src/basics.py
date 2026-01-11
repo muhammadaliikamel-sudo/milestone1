@@ -5,10 +5,10 @@ This module demonstrates basic Python variables and data types.
 """
 
 # Variables with type hints
-name: str = "Muhammed"
-age: int = 25
-height: float = 1.75
-is_student: bool = True
+name: str = "Muhammed Ali"
+age: int = 23
+height: float = 180.5
+is_student: bool = False
 
 
 def describe_person(
@@ -33,7 +33,7 @@ def describe_person(
 
     return (
         f"My name is {name}, I am {age} years old, "
-        f"{height} meters tall, and I am {student_status}."
+        f"{height} cm tall, and I am {student_status}.  "
     )
 
 
